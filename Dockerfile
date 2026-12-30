@@ -1,0 +1,1 @@
+FROM misham99/hr_assistant_backend:latest
